@@ -1,61 +1,56 @@
 <div align="center">
 
-# ebeimo
+# Hi there, I'm ebeimo 👋
 
-**保持简洁，持续构建。**
+### 🚀 Building, learning, and shipping ideas with code
 
-`Code` · `Design` · `Learning` · `Shipping`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=720&lines=Welcome+to+my+GitHub+profile;I+love+turning+ideas+into+projects;Always+learning%2C+always+building" alt="Typing SVG" />
 
 </div>
 
 ---
 
-## About
+## ✨ About Me
 
-我喜欢把想法整理成清晰的结构，再用代码把它们变成可以被看见、被使用、被持续改进的作品。
+- 💡 Passionate about technology, product thinking, and practical problem solving
+- 🧩 Interested in building clean, useful, and maintainable software
+- 📚 Always exploring new tools, workflows, and development patterns
+- 🤝 Open to collaboration, learning, and meaningful project ideas
 
-- 专注于写出清晰、稳定、可维护的代码
-- 关注产品体验、工程质量和长期迭代
-- 用项目记录学习，用实践建立能力
-
-## Focus
-
-```text
-Learning     ███████████████░░░  持续输入
-Building     ██████████████░░░░  项目驱动
-Refining     ████████████░░░░░░  打磨细节
-Shipping     ███████████░░░░░░░  稳定交付
-```
-
-## Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=3178C6)
-![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=3776AB)
-![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=F05032)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
-## Stats
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="155" src="https://github-readme-stats.vercel.app/api?username=ebeimo&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&locale=cn" alt="GitHub Stats" />
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ebeimo&layout=compact&theme=github_dark&hide_border=true&locale=cn" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ebeimo&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ebeimo&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 </div>
 
-## Contact
+## 🌱 Current Focus
+
+- Building a stronger project portfolio
+- Improving code quality and engineering habits
+- Learning by creating practical, visible work
+- Sharing progress through GitHub repositories
+
+## 📫 Connect
 
 <div align="center">
 
-[GitHub](https://github.com/ebeimo) · **ebeimo**
-
-![Profile Views](https://komarev.com/ghpvc/?username=ebeimo&style=flat-square&color=111111)
+[![GitHub](https://img.shields.io/badge/GitHub-ebeimo-181717?style=for-the-badge&logo=github)](https://github.com/ebeimo)
 
 </div>
 
@@ -63,6 +58,8 @@ Shipping     ███████████░░░░░░░  稳定交�
 
 <div align="center">
 
-**Less, but better.**
+### ⭐ Thanks for visiting my profile!
+
+![Profile Views](https://komarev.com/ghpvc/?username=ebeimo&style=flat-square&color=36BCF7)
 
 </div>
